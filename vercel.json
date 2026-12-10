@@ -15,6 +15,16 @@
       "source": "/work.html",
       "destination": "/projects",
       "permanent": true
+    },
+    {
+      "source": "/projects/ae1",
+      "destination": "/projects/archive",
+      "permanent": true
+    },
+    {
+      "source": "/projects/v3",
+      "destination": "/projects/victony-twin",
+      "permanent": true
     }
   ],
   "rewrites": [
