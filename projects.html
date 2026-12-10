@@ -414,6 +414,7 @@ section.work-cta{padding:0}
 .player-bar{width:min(100%, 1400px);display:flex;justify-content:space-between;align-items:center;gap:16px;color:#fff}
 .player-title{font-size:13px;font-weight:500;letter-spacing:.08em;text-transform:uppercase}
 .player .box-btn{color:#fff;min-width:0}
+.player-actions{display:flex;gap:10px;flex-shrink:0}
 </style>
 </head>
 <body>
@@ -447,53 +448,68 @@ section.work-cta{padding:0}
   </section>
 
   <section class="pt-grid" id="ptGrid" aria-label="Projects">
-      <article class="pt" data-cat="series" data-title="Viking" data-full="https://vz-382c5475-4dd.b-cdn.net/1df16d30-21bb-483e-9ac2-20780b202bea/play_1080p.mp4" data-src="https://vz-382c5475-4dd.b-cdn.net/1df16d30-21bb-483e-9ac2-20780b202bea/play_1080p.mp4" data-lb="0">
-        <div class="pt-parallax"><video class="pt-video" muted loop playsinline preload="metadata" poster="videos/posters/viking.jpg" src="https://vz-382c5475-4dd.b-cdn.net/1df16d30-21bb-483e-9ac2-20780b202bea/play_1080p.mp4"></video></div>
+      <article class="pt" data-cat="series" data-title="The Hive" data-slug="the-hive" data-full="https://vz-382c5475-4dd.b-cdn.net/5358f50f-ed06-497d-9419-8697b200d978/play_1080p.mp4" data-src="https://vz-382c5475-4dd.b-cdn.net/5358f50f-ed06-497d-9419-8697b200d978/play_720p.mp4" data-lb="1">
+        <div class="pt-parallax"><video class="pt-video lb" muted loop playsinline preload="metadata" poster="https://vz-382c5475-4dd.b-cdn.net/5358f50f-ed06-497d-9419-8697b200d978/thumbnail.jpg" src="https://vz-382c5475-4dd.b-cdn.net/5358f50f-ed06-497d-9419-8697b200d978/play_720p.mp4"></video></div>
+        <button class="pt-open" type="button" aria-label="Play The Hive"></button>
+        <span class="box-btn light pt-label">The Hive<svg viewBox="0 0 12 12" aria-hidden="true"><path d="M1 6h9M6.5 2.5 10 6l-3.5 3.5" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></span>
+      </article>
+      <article class="pt" data-cat="series" data-title="AE1" data-slug="ae1" data-full="https://vz-382c5475-4dd.b-cdn.net/38862cb2-35d3-4981-b0a6-9aab3d3b6190/play_1080p.mp4" data-src="https://vz-382c5475-4dd.b-cdn.net/38862cb2-35d3-4981-b0a6-9aab3d3b6190/play_720p.mp4" data-lb="1">
+        <div class="pt-parallax"><video class="pt-video lb" muted loop playsinline preload="metadata" poster="https://vz-382c5475-4dd.b-cdn.net/38862cb2-35d3-4981-b0a6-9aab3d3b6190/thumbnail_1.jpg" src="https://vz-382c5475-4dd.b-cdn.net/38862cb2-35d3-4981-b0a6-9aab3d3b6190/play_720p.mp4"></video></div>
+        <button class="pt-open" type="button" aria-label="Play AE1"></button>
+        <span class="box-btn light pt-label">AE1<svg viewBox="0 0 12 12" aria-hidden="true"><path d="M1 6h9M6.5 2.5 10 6l-3.5 3.5" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></span>
+      </article>
+      <article class="pt" data-cat="series" data-title="V3" data-slug="v3" data-full="https://vz-382c5475-4dd.b-cdn.net/ad94c7e5-3d34-4f2b-8fea-d25a16da27f4/play_1080p.mp4" data-src="https://vz-382c5475-4dd.b-cdn.net/ad94c7e5-3d34-4f2b-8fea-d25a16da27f4/play_720p.mp4" data-lb="1">
+        <div class="pt-parallax"><video class="pt-video lb" muted loop playsinline preload="metadata" poster="https://vz-382c5475-4dd.b-cdn.net/ad94c7e5-3d34-4f2b-8fea-d25a16da27f4/thumbnail.jpg" src="https://vz-382c5475-4dd.b-cdn.net/ad94c7e5-3d34-4f2b-8fea-d25a16da27f4/play_720p.mp4"></video></div>
+        <button class="pt-open" type="button" aria-label="Play V3"></button>
+        <span class="box-btn light pt-label">V3<svg viewBox="0 0 12 12" aria-hidden="true"><path d="M1 6h9M6.5 2.5 10 6l-3.5 3.5" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></span>
+      </article>
+      <article class="pt" data-cat="series" data-title="Viking" data-slug="viking" data-full="https://vz-382c5475-4dd.b-cdn.net/1df16d30-21bb-483e-9ac2-20780b202bea/play_1080p.mp4" data-src="https://vz-382c5475-4dd.b-cdn.net/1df16d30-21bb-483e-9ac2-20780b202bea/play_1080p.mp4" data-lb="0">
+        <div class="pt-parallax"><video class="pt-video" muted loop playsinline preload="metadata" poster="/videos/posters/viking.jpg" src="https://vz-382c5475-4dd.b-cdn.net/1df16d30-21bb-483e-9ac2-20780b202bea/play_1080p.mp4"></video></div>
         <button class="pt-open" type="button" aria-label="Play Viking"></button>
         <span class="box-btn light pt-label">Viking<svg viewBox="0 0 12 12" aria-hidden="true"><path d="M1 6h9M6.5 2.5 10 6l-3.5 3.5" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></span>
       </article>
-      <article class="pt" data-cat="brand" data-title="Zara Commercial" data-full="https://vz-382c5475-4dd.b-cdn.net/1ce2de80-2b4c-4df7-97f6-afbaea1af718/play_1080p.mp4" data-src="https://vz-382c5475-4dd.b-cdn.net/1ce2de80-2b4c-4df7-97f6-afbaea1af718/play_1080p.mp4" data-lb="0">
-        <div class="pt-parallax"><video class="pt-video" muted loop playsinline preload="metadata" poster="videos/posters/zara-commercial.jpg" src="https://vz-382c5475-4dd.b-cdn.net/1ce2de80-2b4c-4df7-97f6-afbaea1af718/play_1080p.mp4"></video></div>
+      <article class="pt" data-cat="brand" data-title="Zara Commercial" data-slug="zara-commercial" data-full="https://vz-382c5475-4dd.b-cdn.net/1ce2de80-2b4c-4df7-97f6-afbaea1af718/play_1080p.mp4" data-src="https://vz-382c5475-4dd.b-cdn.net/1ce2de80-2b4c-4df7-97f6-afbaea1af718/play_1080p.mp4" data-lb="0">
+        <div class="pt-parallax"><video class="pt-video" muted loop playsinline preload="metadata" poster="/videos/posters/zara-commercial.jpg" src="https://vz-382c5475-4dd.b-cdn.net/1ce2de80-2b4c-4df7-97f6-afbaea1af718/play_1080p.mp4"></video></div>
         <button class="pt-open" type="button" aria-label="Play Zara Commercial"></button>
         <span class="box-btn light pt-label">Zara Commercial<svg viewBox="0 0 12 12" aria-hidden="true"><path d="M1 6h9M6.5 2.5 10 6l-3.5 3.5" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></span>
       </article>
-      <article class="pt" data-cat="brand" data-title="H&amp;M" data-full="https://vz-382c5475-4dd.b-cdn.net/ae4f2bd7-e83d-48dd-8498-edd66532db32/play_1080p.mp4" data-src="https://vz-382c5475-4dd.b-cdn.net/ae4f2bd7-e83d-48dd-8498-edd66532db32/play_1080p.mp4" data-lb="0">
-        <div class="pt-parallax"><video class="pt-video" muted loop playsinline preload="metadata" poster="videos/posters/hm.jpg" src="https://vz-382c5475-4dd.b-cdn.net/ae4f2bd7-e83d-48dd-8498-edd66532db32/play_1080p.mp4"></video></div>
+      <article class="pt" data-cat="brand" data-title="H&amp;M" data-slug="hm" data-full="https://vz-382c5475-4dd.b-cdn.net/ae4f2bd7-e83d-48dd-8498-edd66532db32/play_1080p.mp4" data-src="https://vz-382c5475-4dd.b-cdn.net/ae4f2bd7-e83d-48dd-8498-edd66532db32/play_1080p.mp4" data-lb="0">
+        <div class="pt-parallax"><video class="pt-video" muted loop playsinline preload="metadata" poster="/videos/posters/hm.jpg" src="https://vz-382c5475-4dd.b-cdn.net/ae4f2bd7-e83d-48dd-8498-edd66532db32/play_1080p.mp4"></video></div>
         <button class="pt-open" type="button" aria-label="Play H&amp;M"></button>
         <span class="box-btn light pt-label">H&amp;M<svg viewBox="0 0 12 12" aria-hidden="true"><path d="M1 6h9M6.5 2.5 10 6l-3.5 3.5" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></span>
       </article>
-      <article class="pt" data-cat="brand" data-title="Porsche Commercial" data-full="https://vz-382c5475-4dd.b-cdn.net/8d8bf686-8d54-445c-8d69-c54acc36b2d9/play_1080p.mp4" data-src="https://vz-382c5475-4dd.b-cdn.net/8d8bf686-8d54-445c-8d69-c54acc36b2d9/play_1080p.mp4" data-lb="1">
-        <div class="pt-parallax"><video class="pt-video lb" muted loop playsinline preload="metadata" poster="videos/posters/porsche.jpg" src="https://vz-382c5475-4dd.b-cdn.net/8d8bf686-8d54-445c-8d69-c54acc36b2d9/play_1080p.mp4"></video></div>
+      <article class="pt" data-cat="brand" data-title="Porsche Commercial" data-slug="porsche-commercial" data-full="https://vz-382c5475-4dd.b-cdn.net/8d8bf686-8d54-445c-8d69-c54acc36b2d9/play_1080p.mp4" data-src="https://vz-382c5475-4dd.b-cdn.net/8d8bf686-8d54-445c-8d69-c54acc36b2d9/play_1080p.mp4" data-lb="1">
+        <div class="pt-parallax"><video class="pt-video lb" muted loop playsinline preload="metadata" poster="/videos/posters/porsche.jpg" src="https://vz-382c5475-4dd.b-cdn.net/8d8bf686-8d54-445c-8d69-c54acc36b2d9/play_1080p.mp4"></video></div>
         <button class="pt-open" type="button" aria-label="Play Porsche Commercial"></button>
         <span class="box-btn light pt-label">Porsche Commercial<svg viewBox="0 0 12 12" aria-hidden="true"><path d="M1 6h9M6.5 2.5 10 6l-3.5 3.5" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></span>
       </article>
-      <article class="pt" data-cat="series" data-title="The Commet Queen" data-full="https://vz-382c5475-4dd.b-cdn.net/13cc00b7-3ad6-4d9f-98e3-986f841c75f2/play_1080p.mp4" data-src="https://vz-382c5475-4dd.b-cdn.net/13cc00b7-3ad6-4d9f-98e3-986f841c75f2/play_720p.mp4" data-lb="0">
-        <div class="pt-parallax"><video class="pt-video" muted loop playsinline preload="metadata" poster="videos/posters/comet-queen.jpg" src="https://vz-382c5475-4dd.b-cdn.net/13cc00b7-3ad6-4d9f-98e3-986f841c75f2/play_720p.mp4"></video></div>
-        <button class="pt-open" type="button" aria-label="Play The Commet Queen"></button>
-        <span class="box-btn light pt-label">The Commet Queen<svg viewBox="0 0 12 12" aria-hidden="true"><path d="M1 6h9M6.5 2.5 10 6l-3.5 3.5" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></span>
+      <article class="pt" data-cat="series" data-title="The Comet Queen" data-slug="the-comet-queen" data-full="https://vz-382c5475-4dd.b-cdn.net/13cc00b7-3ad6-4d9f-98e3-986f841c75f2/play_1080p.mp4" data-src="https://vz-382c5475-4dd.b-cdn.net/13cc00b7-3ad6-4d9f-98e3-986f841c75f2/play_720p.mp4" data-lb="0">
+        <div class="pt-parallax"><video class="pt-video" muted loop playsinline preload="metadata" poster="/videos/posters/comet-queen.jpg" src="https://vz-382c5475-4dd.b-cdn.net/13cc00b7-3ad6-4d9f-98e3-986f841c75f2/play_720p.mp4"></video></div>
+        <button class="pt-open" type="button" aria-label="Play The Comet Queen"></button>
+        <span class="box-btn light pt-label">The Comet Queen<svg viewBox="0 0 12 12" aria-hidden="true"><path d="M1 6h9M6.5 2.5 10 6l-3.5 3.5" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></span>
       </article>
-      <article class="pt" data-cat="series" data-title="My Fake Mate" data-full="https://vz-382c5475-4dd.b-cdn.net/f2550c3e-62bd-4050-8cf4-4b8eda3aaf87/play_1080p.mp4" data-src="https://vz-382c5475-4dd.b-cdn.net/f2550c3e-62bd-4050-8cf4-4b8eda3aaf87/play_720p.mp4" data-lb="0">
-        <div class="pt-parallax"><video class="pt-video" muted loop playsinline preload="metadata" poster="videos/posters/my-fake-mate.jpg" src="https://vz-382c5475-4dd.b-cdn.net/f2550c3e-62bd-4050-8cf4-4b8eda3aaf87/play_720p.mp4"></video></div>
+      <article class="pt" data-cat="series" data-title="My Fake Mate" data-slug="my-fake-mate" data-full="https://vz-382c5475-4dd.b-cdn.net/f2550c3e-62bd-4050-8cf4-4b8eda3aaf87/play_1080p.mp4" data-src="https://vz-382c5475-4dd.b-cdn.net/f2550c3e-62bd-4050-8cf4-4b8eda3aaf87/play_720p.mp4" data-lb="0">
+        <div class="pt-parallax"><video class="pt-video" muted loop playsinline preload="metadata" poster="/videos/posters/my-fake-mate.jpg" src="https://vz-382c5475-4dd.b-cdn.net/f2550c3e-62bd-4050-8cf4-4b8eda3aaf87/play_720p.mp4"></video></div>
         <button class="pt-open" type="button" aria-label="Play My Fake Mate"></button>
         <span class="box-btn light pt-label">My Fake Mate<svg viewBox="0 0 12 12" aria-hidden="true"><path d="M1 6h9M6.5 2.5 10 6l-3.5 3.5" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></span>
       </article>
-      <article class="pt" data-cat="series" data-title="My Werewolf Lover" data-full="https://vz-382c5475-4dd.b-cdn.net/26d3e53e-c378-48b6-a109-f03a72abc7bb/play_1080p.mp4" data-src="https://vz-382c5475-4dd.b-cdn.net/26d3e53e-c378-48b6-a109-f03a72abc7bb/play_720p.mp4" data-lb="0">
-        <div class="pt-parallax"><video class="pt-video" muted loop playsinline preload="metadata" poster="videos/posters/werewolf-lover.jpg" src="https://vz-382c5475-4dd.b-cdn.net/26d3e53e-c378-48b6-a109-f03a72abc7bb/play_720p.mp4"></video></div>
+      <article class="pt" data-cat="series" data-title="My Werewolf Lover" data-slug="my-werewolf-lover" data-full="https://vz-382c5475-4dd.b-cdn.net/26d3e53e-c378-48b6-a109-f03a72abc7bb/play_1080p.mp4" data-src="https://vz-382c5475-4dd.b-cdn.net/26d3e53e-c378-48b6-a109-f03a72abc7bb/play_720p.mp4" data-lb="0">
+        <div class="pt-parallax"><video class="pt-video" muted loop playsinline preload="metadata" poster="/videos/posters/werewolf-lover.jpg" src="https://vz-382c5475-4dd.b-cdn.net/26d3e53e-c378-48b6-a109-f03a72abc7bb/play_720p.mp4"></video></div>
         <button class="pt-open" type="button" aria-label="Play My Werewolf Lover"></button>
         <span class="box-btn light pt-label">My Werewolf Lover<svg viewBox="0 0 12 12" aria-hidden="true"><path d="M1 6h9M6.5 2.5 10 6l-3.5 3.5" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></span>
       </article>
-      <article class="pt" data-cat="series" data-title="My Fae Prince" data-full="https://vz-382c5475-4dd.b-cdn.net/4e07dfa0-7ce6-4927-bde4-4fcd13e2a398/play_1080p.mp4" data-src="https://vz-382c5475-4dd.b-cdn.net/4e07dfa0-7ce6-4927-bde4-4fcd13e2a398/play_720p.mp4" data-lb="0">
-        <div class="pt-parallax"><video class="pt-video" muted loop playsinline preload="metadata" poster="videos/posters/fae-prince.jpg" src="https://vz-382c5475-4dd.b-cdn.net/4e07dfa0-7ce6-4927-bde4-4fcd13e2a398/play_720p.mp4"></video></div>
+      <article class="pt" data-cat="series" data-title="My Fae Prince" data-slug="my-fae-prince" data-full="https://vz-382c5475-4dd.b-cdn.net/4e07dfa0-7ce6-4927-bde4-4fcd13e2a398/play_1080p.mp4" data-src="https://vz-382c5475-4dd.b-cdn.net/4e07dfa0-7ce6-4927-bde4-4fcd13e2a398/play_720p.mp4" data-lb="0">
+        <div class="pt-parallax"><video class="pt-video" muted loop playsinline preload="metadata" poster="/videos/posters/fae-prince.jpg" src="https://vz-382c5475-4dd.b-cdn.net/4e07dfa0-7ce6-4927-bde4-4fcd13e2a398/play_720p.mp4"></video></div>
         <button class="pt-open" type="button" aria-label="Play My Fae Prince"></button>
         <span class="box-btn light pt-label">My Fae Prince<svg viewBox="0 0 12 12" aria-hidden="true"><path d="M1 6h9M6.5 2.5 10 6l-3.5 3.5" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></span>
       </article>
-      <article class="pt" data-cat="series" data-title="Goddess of Stars" data-full="https://vz-382c5475-4dd.b-cdn.net/27e7078e-0343-433c-a97c-a81dce76ffe9/play_1080p.mp4" data-src="https://vz-382c5475-4dd.b-cdn.net/27e7078e-0343-433c-a97c-a81dce76ffe9/play_720p.mp4" data-lb="0">
-        <div class="pt-parallax"><video class="pt-video" muted loop playsinline preload="metadata" poster="videos/posters/goddess-of-stars.jpg" src="https://vz-382c5475-4dd.b-cdn.net/27e7078e-0343-433c-a97c-a81dce76ffe9/play_720p.mp4"></video></div>
+      <article class="pt" data-cat="series" data-title="Goddess of Stars" data-slug="goddess-of-stars" data-full="https://vz-382c5475-4dd.b-cdn.net/27e7078e-0343-433c-a97c-a81dce76ffe9/play_1080p.mp4" data-src="https://vz-382c5475-4dd.b-cdn.net/27e7078e-0343-433c-a97c-a81dce76ffe9/play_720p.mp4" data-lb="0">
+        <div class="pt-parallax"><video class="pt-video" muted loop playsinline preload="metadata" poster="/videos/posters/goddess-of-stars.jpg" src="https://vz-382c5475-4dd.b-cdn.net/27e7078e-0343-433c-a97c-a81dce76ffe9/play_720p.mp4"></video></div>
         <button class="pt-open" type="button" aria-label="Play Goddess of Stars"></button>
         <span class="box-btn light pt-label">Goddess of Stars<svg viewBox="0 0 12 12" aria-hidden="true"><path d="M1 6h9M6.5 2.5 10 6l-3.5 3.5" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></span>
       </article>
-      <article class="pt" data-cat="series" data-title="Cyberpunk" data-full="https://vz-382c5475-4dd.b-cdn.net/d2874357-a25f-4762-b18f-c26008b271c5/play_1080p.mp4" data-src="https://vz-382c5475-4dd.b-cdn.net/d2874357-a25f-4762-b18f-c26008b271c5/play_720p.mp4" data-lb="0">
-        <div class="pt-parallax"><video class="pt-video" muted loop playsinline preload="metadata" poster="videos/posters/cyberpunk.jpg" src="https://vz-382c5475-4dd.b-cdn.net/d2874357-a25f-4762-b18f-c26008b271c5/play_720p.mp4"></video></div>
+      <article class="pt" data-cat="series" data-title="Cyberpunk" data-slug="cyberpunk" data-full="https://vz-382c5475-4dd.b-cdn.net/d2874357-a25f-4762-b18f-c26008b271c5/play_1080p.mp4" data-src="https://vz-382c5475-4dd.b-cdn.net/d2874357-a25f-4762-b18f-c26008b271c5/play_720p.mp4" data-lb="0">
+        <div class="pt-parallax"><video class="pt-video" muted loop playsinline preload="metadata" poster="/videos/posters/cyberpunk.jpg" src="https://vz-382c5475-4dd.b-cdn.net/d2874357-a25f-4762-b18f-c26008b271c5/play_720p.mp4"></video></div>
         <button class="pt-open" type="button" aria-label="Play Cyberpunk"></button>
         <span class="box-btn light pt-label">Cyberpunk<svg viewBox="0 0 12 12" aria-hidden="true"><path d="M1 6h9M6.5 2.5 10 6l-3.5 3.5" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></span>
       </article>
@@ -534,7 +550,7 @@ section.work-cta{padding:0}
 
 <div class="player" id="player" hidden role="dialog" aria-modal="true" aria-labelledby="playerTitle">
   <video id="playerVideo" controls playsinline></video>
-  <div class="player-bar"><span class="player-title" id="playerTitle"></span><button class="box-btn" type="button" id="playerClose">Close<svg viewBox="0 0 12 12" aria-hidden="true"><path d="M1 6h9M6.5 2.5 10 6l-3.5 3.5" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></button></div>
+  <div class="player-bar"><span class="player-title" id="playerTitle"></span><div class="player-actions"><button class="box-btn" type="button" id="playerShare"><span id="playerShareLabel">Share</span><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M3 9 9.5 2.5M4 2.5h5.5V8" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></button><button class="box-btn" type="button" id="playerClose">Close<svg viewBox="0 0 12 12" aria-hidden="true"><path d="M1 6h9M6.5 2.5 10 6l-3.5 3.5" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></button></div></div>
 </div>
 
 <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
@@ -681,23 +697,73 @@ section.work-cta{padding:0}
 
   /* video player */
   var player = document.getElementById('player'), pv = document.getElementById('playerVideo'), pt = document.getElementById('playerTitle'), lastFocus = null;
-  function openPlayer(t){
-    lastFocus = document.activeElement;
+  /* each project has its own shareable link: /projects/<slug> */
+  var BASE_TITLE = document.title, current = null, pushed = false;
+  function slugFromPath(){ var m = location.pathname.match(/^\/projects\/([^\/]+)\/?$/); return m ? decodeURIComponent(m[1]).toLowerCase() : null; }
+  function tileFor(slug){ return tiles.filter(function(t){ return t.dataset.slug === slug; })[0] || null; }
+  function projectUrl(t){ return location.origin + '/projects/' + t.dataset.slug; }
+  function openPlayer(t, fromUrl){
+    lastFocus = document.activeElement; current = t;
     pv.muted = false; pv.volume = 1;
     pv.onerror = function(){ if (pv.getAttribute('src') !== t.dataset.src) { pv.onerror = null; pv.src = t.dataset.src; pv.play().catch(function(){}); } };
     pv.src = t.dataset.full || t.dataset.src; pv.poster = t.querySelector('video').poster;
     pt.innerHTML = t.dataset.title;
+    document.title = pt.textContent + ' | ' + BASE_TITLE;
+    if (!fromUrl) { history.pushState({ slug: t.dataset.slug }, '', '/projects/' + t.dataset.slug); pushed = true; }
+    shareLabel.textContent = 'Share';
     player.hidden = false; if (lenis) lenis.stop();
-    pv.play().catch(function(){});
+    pv.play().catch(function(){});  /* a visitor arriving from a link may need to press play: browsers block sound before a click */
     document.getElementById('playerClose').focus();
   }
-  function closePlayer(){
+  function hidePlayer(){
     pv.pause(); pv.removeAttribute('src'); pv.load();
     player.hidden = true; if (lenis) lenis.start();
+    document.title = BASE_TITLE; current = null;
     if (lastFocus) lastFocus.focus();
   }
+  function closePlayer(){
+    if (pushed) { pushed = false; history.back(); return; }  /* popstate hides the player */
+    history.replaceState(null, '', '/projects');
+    hidePlayer();
+  }
+  addEventListener('popstate', function(){
+    var t = tileFor(slugFromPath());
+    if (t) { if (t !== current) openPlayer(t, true); }
+    else { pushed = false; if (!player.hidden) hidePlayer(); }
+  });
+
+  /* share button: native share sheet on phones, copy link elsewhere */
+  var shareLabel = document.getElementById('playerShareLabel'), shareTimer = null;
+  function flash(msg){ shareLabel.textContent = msg; clearTimeout(shareTimer); shareTimer = setTimeout(function(){ shareLabel.textContent = 'Share'; }, 2000); }
+  function copyText(text){
+    if (navigator.clipboard && window.isSecureContext) return navigator.clipboard.writeText(text);
+    return new Promise(function(res, rej){
+      var ta = document.createElement('textarea'); ta.value = text; ta.setAttribute('readonly', ''); ta.style.position = 'fixed'; ta.style.opacity = '0';
+      document.body.appendChild(ta); ta.select();
+      try { document.execCommand('copy') ? res() : rej(); } catch (err) { rej(err); }
+      document.body.removeChild(ta);
+    });
+  }
+  document.getElementById('playerShare').addEventListener('click', function(){
+    if (!current) return;
+    var url = projectUrl(current), title = pt.textContent + ' | New Era Studios';
+    if (navigator.share && matchMedia('(pointer: coarse)').matches) {
+      navigator.share({ title: title, url: url }).catch(function(){});
+    } else {
+      copyText(url).then(function(){ flash('Link copied'); }, function(){ prompt('Copy this link:', url); });
+    }
+  });
+
   tiles.forEach(function(t){ t.querySelector('.pt-open').addEventListener('click', function(){ openPlayer(t); }); });
   document.getElementById('playerClose').addEventListener('click', closePlayer);
+
+  /* arriving on /projects/<slug>: open that video straight away */
+  var initialSlug = slugFromPath();
+  if (initialSlug) {
+    var initialTile = tileFor(initialSlug);
+    if (initialTile) openPlayer(initialTile, true);
+    else history.replaceState(null, '', '/projects');
+  }
   player.addEventListener('click', function(e){ if (e.target === player) closePlayer(); });
   addEventListener('keydown', function(e){ if (e.key === 'Escape' && !player.hidden) closePlayer(); });
 
