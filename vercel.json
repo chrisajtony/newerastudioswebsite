@@ -25,6 +25,16 @@
       "source": "/projects/v3",
       "destination": "/projects/victony-twin",
       "permanent": true
+    },
+    {
+      "source": "/projects/untitled-1",
+      "destination": "/projects/watch-1",
+      "permanent": true
+    },
+    {
+      "source": "/projects/untitled-2",
+      "destination": "/projects/watch-2",
+      "permanent": true
     }
   ],
   "rewrites": [
