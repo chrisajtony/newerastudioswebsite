@@ -20,7 +20,7 @@
   "rewrites": [
     {
       "source": "/projects/:slug",
-      "destination": "/projects.html"
+      "destination": "/projects"
     }
   ]
 }
