@@ -69,7 +69,7 @@ h1{margin:0;font-size:clamp(36px, 3.6vw, 68px);font-weight:400;letter-spacing:-.
 </header>
 
 <main class="contact">
-  <video class="bg-video" id="bgVideo" autoplay muted loop playsinline preload="auto" src="https://vz-382c5475-4dd.b-cdn.net/f338cfef-645c-43ba-bf63-fb7c45142105/play_1080p.mp4" aria-hidden="true"></video>
+  <video controlslist="nodownload" class="bg-video" id="bgVideo" autoplay muted loop playsinline preload="auto" src="https://vz-382c5475-4dd.b-cdn.net/f338cfef-645c-43ba-bf63-fb7c45142105/play_1080p.mp4" aria-hidden="true"></video>
   <div class="copy">
     <div class="cta">
       <h1>The best projects start<br>with a good conversation.</h1>
@@ -98,6 +98,15 @@ h1{margin:0;font-size:clamp(36px, 3.6vw, 68px);font-weight:400;letter-spacing:-.
   var bg = document.getElementById('bgVideo');
   bg.addEventListener('error', function(){ bg.style.display = 'none'; });
   if (reduce) { bg.removeAttribute('autoplay'); bg.pause(); }
+})();
+</script>
+<script>
+/* no downloading: hide the download button and block "Save video as" on every video */
+(function(){
+  function lock(v){ v.setAttribute('controlslist', 'nodownload'); v.setAttribute('disableremoteplayback', ''); v.addEventListener('contextmenu', function(e){ e.preventDefault(); }); }
+  document.querySelectorAll('video').forEach(lock);
+  document.addEventListener('contextmenu', function(e){ if (e.target.closest && (e.target.closest('video') || e.target.closest('.player, .pt, .hp-item, .sig-media, .hv-wrap'))) e.preventDefault(); });
+  document.addEventListener('dragstart', function(e){ if (e.target.tagName === 'VIDEO') e.preventDefault(); });
 })();
 </script>
 </body>
